@@ -1,0 +1,3245 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- swiper cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <!-- animation css -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <!-- google font robbto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- fontawesome cdn -->
+    <script
+      src="https://kit.fontawesome.com/abe88cc625.js"
+      crossorigin="anonymous"
+    ></script>
+    <!-- daisyui cdn -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <!-- tailwind cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Fresh Vegetable And Food</title>
+    <style type="text/tailwindcss">
+      @keyframes slow-spin {
+        from {
+          transform: rotate(0deg);
+        }
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      .slow-spin {
+        animation: slow-spin 10s linear infinite;
+      }
+
+      @keyframes bounceInfinite {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(20px);
+        }
+      }
+      .bounceInfinite {
+        animation: bounceInfinite 3s ease-in-out infinite;
+      }
+      @theme {
+        --color-primary: #7fba00;
+        --color-style: #b23e4a;
+        --font-robbto: "Roboto", sans-serif;
+        --font-great: "Great Vibes", cursive;
+      }
+      .popular {
+        clip-path: polygon(
+          0 0,
+          49% 27%,
+          100% 1%,
+          100% 100%,
+          100% 100%,
+          100% 100%,
+          0 100%,
+          0 100%,
+          0 100%
+        );
+      }
+      .food-shadow {
+        box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px,
+          rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+      }
+    </style>
+  </head>
+  <body class="select-text selection:bg-green-500 selection:text-white">
+    <header>
+      <!-- section top site -->
+      <section class="bg-black">
+        <div
+          class="md:flex hidden justify-between text-white font-robbto max-w-6xl px-4 lg:px-0 mx-auto"
+        >
+          <div
+            class="flex flex-col text-sm md:flex-row md:gap-10 text-center space-y-2"
+          >
+            <p><i class="fa-solid fa-envelope"></i> info@webmail.com</p>
+            <p>
+              <i class="fa-solid fa-location-dot"></i> 15/A Dhaka Bangladesh
+            </p>
+          </div>
+          <div class="text-center">
+            <span class="space-x-2">
+              <a href=""><i class="fa-brands fa-facebook-f text-sm"></i></a>
+              <a href=""><i class="fa-brands fa-twitter"></i></a>
+              <a href=""><i class="fa-brands fa-instagram"></i></a>
+              <a href=""><i class="fa-brands fa-linkedin-in"></i></a>
+            </span>
+          </div>
+        </div>
+      </section>
+      <!-- nav section start -->
+      <section class="fixed w-full top-0 z-50 bg-white shadow">
+        <div class="navbar max-w-6xl p-0 px-4 lg:px-0 mx-auto">
+          <div class="navbar-start">
+            <div class="md:hidden">
+              <input id="my-drawer" type="checkbox" class="drawer-toggle" />
+              <div class="drawer-content">
+                <!-- Hamburger menu button -->
+                <label
+                  for="my-drawer"
+                  class="bg-primary px-2.5 text-white rounded py-0.5 drawer-button"
+                >
+                  <i class="fa-solid fa-bars"></i>
+                </label>
+              </div>
+
+              <div class="drawer-side">
+                <label
+                  for="my-drawer"
+                  aria-label="close sidebar"
+                  class="drawer-overlay"
+                ></label>
+                <div
+                  class="menu menu-vertical bg-base-200 text-base-content min-h-screen w-full z-50 flex flex-col"
+                >
+                  <!-- Menu items at top -->
+                  <div
+                    class="flex-1 flex flex-col space-y-3 text-lg font-openSans w-2/3 px-4"
+                  >
+                    <a href="" class="hover:text-primary duration-700 delay-300"
+                      >Home</a
+                    >
+                    <a href="" class="hover:text-primary duration-700 delay-300"
+                      >About Us</a
+                    >
+                    <a href="" class="hover:text-primary duration-700 delay-300"
+                      >Services</a
+                    >
+                    <a href="" class="hover:text-primary duration-700 delay-300"
+                      >Doctors</a
+                    >
+                    <a href="" class="hover:text-primary duration-700 delay-300"
+                      >Gallery</a
+                    >
+                    <a href="" class="hover:text-primary duration-700 delay-300"
+                      >Blog</a
+                    >
+                    <a href="" class="hover:text-primary duration-700 delay-300"
+                      >Contact</a
+                    >
+                  </div>
+
+                  <!-- Close button at bottom -->
+                  <div class="absolute right-4">
+                    <label for="my-drawer" class="btn btn-block btn-primary">
+                      <i class="fa-solid fa-xmark"></i>
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <img
+              class="max-w-16 cursor-pointer"
+              src="./assets/log/logo.png"
+              alt=""
+            />
+            <a
+              href="#"
+              title="GRAINLEAF"
+              class="text-2xl truncate font-robbto font-semibold text-primary"
+              >GrainLeaf</a
+            >
+          </div>
+          <div class="navbar-center hidden lg:flex">
+            <ul
+              class="menu menu-horizontal px-1 text-base font-robbto gap-5 text-slate-500"
+            >
+              <a href="" class="hover:text-primary duration-700 delay-300"
+                >Home</a
+              >
+              <a href="" class="hover:text-primary duration-700 delay-300"
+                >About Us</a
+              >
+              <a href="" class="hover:text-primary duration-700 delay-300"
+                >Services</a
+              >
+              <a href="" class="hover:text-primary duration-700 delay-300"
+                >Doctors</a
+              >
+              <a href="" class="hover:text-primary duration-700 delay-300"
+                >Gallery</a
+              >
+              <a href="" class="hover:text-primary duration-700 delay-300"
+                >Blog</a
+              >
+              <a href="" class="hover:text-primary duration-700 delay-300"
+                >Contact</a
+              >
+            </ul>
+          </div>
+          <div class="navbar-end md:space-x-4 space-x-2">
+            <span
+              class="size-8 cursor-pointer hover:bg-primary hover:text-white duration-700 flex items-center justify-center rounded-full border border-stone-400 text-stone-400 hover:border-primary"
+            >
+              <i class="fa-solid fa-magnifying-glass"></i
+            ></span>
+            <span
+              id="user-inof"
+              class="size-8 cursor-pointer hover:bg-primary hover:text-white duration-700 flex items-center justify-center rounded-full border border-stone-400 text-stone-400 hover:border-primary"
+            >
+              <i class="fa-solid fa-circle-user text-lg"></i
+            ></span>
+            <span
+              class="size-8 cursor-pointer hover:bg-primary hover:text-white duration-700 flex items-center justify-center rounded-full border border-stone-400 text-stone-400 hover:border-primary"
+              ><i class="fa-regular fa-heart"></i>
+            </span>
+            <div class="drawer-end">
+              <input id="my-drawer-4" type="checkbox" class="drawer-toggle" />
+              <div class="drawer-content">
+                <!-- Page content here -->
+                <label for="my-drawer-4" class="cursor-pointer">
+                  <span
+                    class="size-8 hover:bg-primary hover:text-white duration-700 flex items-center justify-center rounded-full border border-stone-400 text-stone-400 hover:border-primary"
+                  >
+                    <i class="fa-solid fa-bag-shopping"></i>
+                  </span>
+                </label>
+              </div>
+              <div class="drawer-side">
+                <label
+                  for="my-drawer-4"
+                  aria-label="close sidebar"
+                  class="drawer-overlay"
+                ></label>
+                <ul
+                  class="menu bg-base-200 text-base-content min-h-full w-64 p-4"
+                >
+                  <!-- Sidebar content here -->
+                  <div
+                    class="flex-1 flex flex-col space-y-3 text-lg font-openSans w-2/3"
+                  >
+                    <a href="">Slider One</a>
+                    <a href="">Slider Two</a>
+                    <a href="">Slider Three</a>
+                    <a href="">Slider Four</a>
+                    <a href="">Slider Five</a>
+                  </div>
+                </ul>
+                <!-- Close button at bottom -->
+                <div class="absolute top-4 right-4">
+                  <label for="my-drawer-4" class="btn btn-block btn-primary">
+                    <i class="fa-solid fa-xmark"></i>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- nav section end -->
+      <!-- banner section start -->
+      <section>
+        <div
+          class="hero min-h-screen relative"
+          style="background-image: url(./assets/image/slide.jpg)"
+        >
+          <div class="hero-overlay"></div>
+          <div class="text-center">
+            <div class="space-y-3">
+              <p
+                class="text-3xl font-medium font font-great text-style animate__animated animate__zoomIn animate__repeat-3 animate__slow"
+              >
+                100% Guarantee
+              </p>
+              <h1 class="text-4xl font-robbto font-semibold">
+                Organic
+                <span class="font-normal font-great text-primary">Veggies</span>
+                &
+                <span class="font-normal font-great text-primary">Foods</span>
+                You Cook
+                <span class="text-primary font-great">Healthy</span>
+              </h1>
+              <p
+                class="max-w-[45ch] mx-auto text-stone-200 font-robbto animate__animated animate__zoomIn animate__slow"
+              >
+                Organic fruits, vegetables, and a lot more to your door. live
+                organic for live health.
+              </p>
+              <button
+                class="btn btn-primary animate__animated animate__fadeInUp animate__slow"
+              >
+                Shop Now
+              </button>
+            </div>
+          </div>
+          <div>
+            <img
+              class="max-w-1/4 bounceInfinite absolute bottom-5 left-0"
+              src="./assets/image/apple.png"
+              alt=""
+            />
+            <img
+              class="max-w-1/4 bounceInfinite absolute top-0 right-0"
+              src="./assets/image/mango.png"
+              alt=""
+            />
+          </div>
+        </div>
+      </section>
+      <!-- banner section end -->
+    </header>
+    <main>
+      <!-- Popular Food and vegetables start -->
+      <section class="mt-15 bg-[#f1f2f0]">
+        <div class="max-w-6xl px-4 lg:px-0 mx-auto py-10">
+          <div class="text-center space-y-3">
+            <p
+              class="text-2xl font-medium font font-great text-style animate__animated animate__fadeInUp animate__slow"
+            >
+              Health
+            </p>
+            <h1 class="text-4xl font-robbto font-semibold">
+              Fresh & <span class="text-style font-great">Popular</span> Foods
+              and
+              <span class="font-great text-primary">Vegetables</span>
+            </h1>
+            <p class="text-stone-500 font-robbto max-w-[50ch] mx-auto">
+              Explore daily essentials like rice, pulses, and eggs along with
+              farm-fresh vegetables including carrots, spinach, potatoes, and
+              green chili—perfect for healthy meals.
+            </p>
+          </div>
+          <!-- Slider main container -->
+          <div class="swiper" id="swiper1">
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+              <!-- Slides 01-->
+              <div class="swiper-slide">
+                <div class="card relative overflow-hidden group cursor-pointer">
+                  <div>
+                    <!-- Spinning border wrapper -->
+                    <div class="w-40 h-40 relative mx-auto top-10">
+                      <!-- Spinning border layer -->
+                      <div
+                        class="absolute inset-0 rounded-full border-2 border-primary border-dashed slow-spin"
+                      ></div>
+
+                      <!-- Static image layer -->
+                      <div
+                        class="absolute inset-1.5 rounded-full transition-all duration-700 ease-in-out group-hover:opacity-0"
+                      >
+                        <img
+                          src="./assets/foodvege/vegetable1.png"
+                          alt="Shoes"
+                          class="w-full h-full object-cover rounded-full"
+                        />
+                      </div>
+                      <div
+                        class="absolute inset-1.5 rounded-full transition-all duration-700 ease-in-out opacity-0 group-hover:opacity-100"
+                      >
+                        <img
+                          src="./assets/foodvege/vegetable (2).jpg"
+                          alt="Shoes"
+                          class="w-full h-full object-cover rounded-full"
+                        />
+                      </div>
+                    </div>
+                    <div class="card-body bg-white rounded food-shadow">
+                      <div class="mt-5 space-y-2">
+                        <h2 class="text-xl font-medium font-robbto">
+                          Cauliflower & Potato
+                        </h2>
+                        <p class="font-robbto text-stone-500">
+                          Cauliflower is crisp & fresh, while potatoes bring
+                          earthy comfort.
+                        </p>
+                        <span class="space-x-4 text-lg font-robbto"
+                          >Price:
+                          <span class="line-through text-stone-500">$75</span
+                          ><span>$60</span
+                          ><span class="bg-[#e2eec7] text-primary px-1 rounded"
+                            >15%</span
+                          ></span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Slides 02-->
+              <div class="swiper-slide">
+                <div class="card relative overflow-hidden group cursor-pointer">
+                  <div>
+                    <!-- Spinning border wrapper -->
+                    <div class="w-40 h-40 relative mx-auto top-10">
+                      <!-- Spinning border layer -->
+                      <div
+                        class="absolute inset-0 rounded-full border-2 border-primary border-dashed slow-spin"
+                      ></div>
+
+                      <!-- Static image layer -->
+                      <div
+                        class="absolute inset-1.5 rounded-full transition-all duration-700 ease-in-out group-hover:opacity-0"
+                      >
+                        <img
+                          src="./assets/foodvege/2.jpg"
+                          alt="Shoes"
+                          class="w-full h-full object-cover rounded-full"
+                        />
+                      </div>
+                      <div
+                        class="absolute inset-1.5 rounded-full transition-all duration-700 ease-in-out opacity-0 group-hover:opacity-100"
+                      >
+                        <img
+                          src="./assets/foodvege/banana.png"
+                          alt="Shoes"
+                          class="w-full h-full object-cover rounded-full"
+                        />
+                      </div>
+                    </div>
+                    <div class="card-body bg-white rounded food-shadow">
+                      <div class="mt-5 space-y-2">
+                        <h2 class="text-xl font-medium font-robbto">
+                          Mango & Banana
+                        </h2>
+                        <p class="font-robbto text-stone-500">
+                          Sweet mango and creamy banana create a smooth, fruity
+                          dream.
+                        </p>
+                        <span class="space-x-4 text-lg font-robbto"
+                          >Price:
+                          <span class="line-through text-stone-500">$150</span
+                          ><span>$120</span
+                          ><span class="bg-[#e2eec7] text-primary px-1 rounded"
+                            >30%</span
+                          ></span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Slides 03-->
+              <div class="swiper-slide">
+                <div class="card relative overflow-hidden group cursor-pointer">
+                  <div>
+                    <!-- Spinning border wrapper -->
+                    <div class="w-40 h-40 relative mx-auto top-10">
+                      <!-- Spinning border layer -->
+                      <div
+                        class="absolute inset-0 rounded-full border-2 border-primary border-dashed slow-spin"
+                      ></div>
+
+                      <!-- Static image layer -->
+                      <div
+                        class="absolute inset-1.5 rounded-full transition-all duration-700 ease-in-out group-hover:opacity-0"
+                      >
+                        <img
+                          src="./assets/foodvege/vegetable (1).jpg"
+                          alt="Shoes"
+                          class="w-full h-full object-cover rounded-full"
+                        />
+                      </div>
+                      <div
+                        class="absolute inset-1.5 rounded-full transition-all duration-700 ease-in-out opacity-0 group-hover:opacity-100"
+                      >
+                        <img
+                          src="./assets/foodvege/vegetable (2).jpg"
+                          alt="Shoes"
+                          class="w-full h-full object-cover rounded-full"
+                        />
+                      </div>
+                    </div>
+                    <div class="card-body bg-white rounded food-shadow">
+                      <div class="mt-5 space-y-2">
+                        <h2 class="text-xl font-medium font-robbto">
+                          Tomato & Potato
+                        </h2>
+                        <p class="font-robbto text-stone-500">
+                          Juicy tomato with earthy potato makes a hearty, tasty
+                          duo.
+                        </p>
+                        <span class="space-x-4 text-lg font-robbto"
+                          >Price:
+                          <span class="line-through text-stone-500">$70</span
+                          ><span>$56</span
+                          ><span class="bg-[#e2eec7] text-primary px-1 rounded"
+                            >14%</span
+                          ></span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Slides 04-->
+              <div class="swiper-slide">
+                <div class="card relative overflow-hidden group cursor-pointer">
+                  <div>
+                    <!-- Spinning border wrapper -->
+                    <div class="w-40 h-40 relative mx-auto top-10">
+                      <!-- Spinning border layer -->
+                      <div
+                        class="absolute inset-0 rounded-full border-2 border-primary border-dashed slow-spin"
+                      ></div>
+
+                      <!-- Static image layer -->
+                      <div
+                        class="absolute inset-1.5 rounded-full transition-all duration-700 ease-in-out group-hover:opacity-0"
+                      >
+                        <img
+                          src="./assets/foodvege/11.jpg"
+                          alt="Shoes"
+                          class="w-full h-full object-cover rounded-full"
+                        />
+                      </div>
+                      <div
+                        class="absolute inset-1.5 rounded-full transition-all duration-700 ease-in-out opacity-0 group-hover:opacity-100"
+                      >
+                        <img
+                          src="./assets/foodvege/11.png"
+                          alt="Shoes"
+                          class="w-full h-full object-cover rounded-full"
+                        />
+                      </div>
+                    </div>
+                    <div class="card-body bg-white rounded food-shadow">
+                      <div class="mt-5 space-y-2">
+                        <h2 class="text-xl font-medium font-robbto">
+                          Fresh Onion
+                        </h2>
+                        <p class="font-robbto text-stone-500">
+                          Fresh onion offers a sharp, zesty kick to every savory
+                          bite.
+                        </p>
+                        <span class="space-x-4 text-lg font-robbto"
+                          >Price:
+                          <span class="line-through text-stone-500">$45</span
+                          ><span>36$</span
+                          ><span class="bg-[#e2eec7] text-primary px-1 rounded"
+                            >9%</span
+                          ></span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Slides 05-->
+              <div class="swiper-slide">
+                <div class="card relative overflow-hidden group cursor-pointer">
+                  <div>
+                    <!-- Spinning border wrapper -->
+                    <div class="w-40 h-40 relative mx-auto top-10">
+                      <!-- Spinning border layer -->
+                      <div
+                        class="absolute inset-0 rounded-full border-2 border-primary border-dashed slow-spin"
+                      ></div>
+
+                      <!-- Static image layer -->
+                      <div
+                        class="absolute inset-1.5 rounded-full transition-all duration-700 ease-in-out group-hover:opacity-0"
+                      >
+                        <img
+                          src="./assets/foodvege/10.jpg"
+                          alt="Shoes"
+                          class="w-full h-full object-cover rounded-full"
+                        />
+                      </div>
+                      <div
+                        class="absolute inset-1.5 rounded-full transition-all duration-700 ease-in-out opacity-0 group-hover:opacity-100"
+                      >
+                        <img
+                          src="./assets/foodvege/10.png"
+                          alt="Shoes"
+                          class="w-full h-full object-cover rounded-full"
+                        />
+                      </div>
+                    </div>
+                    <div class="card-body bg-white rounded food-shadow">
+                      <div class="mt-5 space-y-2">
+                        <h2 class="text-xl font-medium font-robbto">
+                          Mango & Papapy
+                        </h2>
+                        <p class="font-robbto text-stone-500">
+                          Sweet mango and papaya bring a tropical burst of
+                          sunshine.
+                        </p>
+                        <span class="space-x-4 text-lg font-robbto"
+                          >Price:
+                          <span class="line-through text-stone-500">$100</span
+                          ><span>$70</span
+                          ><span class="bg-[#e2eec7] text-primary px-1 rounded"
+                            >30%</span
+                          ></span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Slides 06-->
+              <div class="swiper-slide">
+                <div class="card relative overflow-hidden group cursor-pointer">
+                  <div>
+                    <!-- Spinning border wrapper -->
+                    <div class="w-40 h-40 relative mx-auto top-10">
+                      <!-- Spinning border layer -->
+                      <div
+                        class="absolute inset-0 rounded-full border-2 border-primary border-dashed slow-spin"
+                      ></div>
+
+                      <!-- Static image layer -->
+                      <div
+                        class="absolute inset-1.5 rounded-full transition-all duration-700 ease-in-out group-hover:opacity-100"
+                      >
+                        <img
+                          src="./assets/foodvege/17_1.jpg"
+                          alt="Shoes"
+                          class="w-full h-full object-cover rounded-full"
+                        />
+                      </div>
+                    </div>
+                    <div class="card-body bg-white rounded food-shadow">
+                      <div class="mt-5 space-y-2">
+                        <h2 class="text-xl font-medium font-robbto">
+                          Fresh Ginger
+                        </h2>
+                        <p class="font-robbto text-stone-500">
+                          Zesty pure ginger with warm spice mix well to add rich
+                          flavor
+                        </p>
+                        <span class="space-x-4 text-lg font-robbto"
+                          >Price:
+                          <span class="line-through text-stone-500">$60</span
+                          ><span>$48</span
+                          ><span class="bg-[#e2eec7] text-primary px-1 rounded"
+                            >13%</span
+                          ></span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Slides 07-->
+              <div class="swiper-slide">
+                <div class="card relative overflow-hidden group cursor-pointer">
+                  <div>
+                    <!-- Spinning border wrapper -->
+                    <div class="w-40 h-40 relative mx-auto top-10">
+                      <!-- Spinning border layer -->
+                      <div
+                        class="absolute inset-0 rounded-full border-2 border-primary border-dashed slow-spin"
+                      ></div>
+
+                      <!-- Static image layer -->
+                      <div
+                        class="absolute inset-1.5 rounded-full transition-all duration-700 ease-in-out group-hover:opacity-0"
+                      >
+                        <img
+                          src="./assets/foodvege/9 (1).png"
+                          alt="Shoes"
+                          class="w-full h-full object-cover rounded-full"
+                        />
+                      </div>
+                      <div
+                        class="absolute inset-1.5 rounded-full transition-all duration-700 ease-in-out opacity-0 group-hover:opacity-100"
+                      >
+                        <img
+                          src="./assets/foodvege/9 (2).png"
+                          alt="Shoes"
+                          class="w-full h-full object-cover rounded-full"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                  <div class="card-body bg-white rounded food-shadow">
+                    <div class="mt-5 space-y-2">
+                      <h2 class="text-xl font-medium font-robbto">
+                        Fresh Ginger
+                      </h2>
+                      <p class="font-robbto text-stone-500">
+                        Sweet Lush strawberry and dragon fruit with exotic
+                        sweetness.
+                      </p>
+                      <span class="space-x-4 text-lg font-robbto"
+                        >Price:
+                        <span class="line-through text-stone-500">$180</span
+                        ><span>$144</span
+                        ><span class="bg-[#e2eec7] text-primary px-1 rounded"
+                          >36%</span
+                        ></span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </section>
+      <!-- Popular Food and vegetables end -->
+
+      <!-- food and vegetables category start -->
+      <section class="max-w-6xl px-4 lg:px-0 mx-auto">
+        <section class="swiper mt-10" id="swiper2">
+          <div class="swiper-wrapper">
+            <!-- 01 category -->
+            <div
+              class="swiper-slide cursor-pointer relative overflow-hidden group"
+            >
+              <img
+                class="rounded-full mx-auto"
+                src="./assets/category/bakery.png"
+                alt=""
+              />
+              <div
+                class="group-hover:bg-white/30 group-hover:backdrop-blur-sm size-20 mx-auto duration-700 group-hover:scale-80 rounded-full absolute top-0 inset-0 flex items-center justify-center z-10"
+              >
+                <i
+                  class="fa-solid fa-plus opacity-0 group-hover:opacity-100 duration-700 text-3xl text-white"
+                ></i>
+              </div>
+            </div>
+            <!-- 02 category -->
+            <div
+              class="swiper-slide cursor-pointer relative overflow-hidden group"
+            >
+              <img
+                class="rounded-full mx-auto"
+                src="./assets/category/drink.png"
+                alt=""
+              />
+              <div
+                class="group-hover:bg-white/30 group-hover:backdrop-blur-sm size-20 mx-auto duration-700 group-hover:scale-80 rounded-full absolute top-0 inset-0 flex items-center justify-center z-10"
+              >
+                <i
+                  class="fa-solid fa-plus opacity-0 group-hover:opacity-100 duration-700 text-3xl text-white"
+                ></i>
+              </div>
+            </div>
+            <!-- 03 category -->
+            <div
+              class="swiper-slide cursor-pointer relative overflow-hidden group"
+            >
+              <img
+                class="rounded-full mx-auto"
+                src="./assets/category/food.png"
+                alt=""
+              />
+              <div
+                class="group-hover:bg-white/30 group-hover:backdrop-blur-sm size-20 mx-auto duration-700 group-hover:scale-80 rounded-full absolute top-0 inset-0 flex items-center justify-center z-10"
+              >
+                <i
+                  class="fa-solid fa-plus opacity-0 group-hover:opacity-100 duration-700 text-3xl text-white"
+                ></i>
+              </div>
+            </div>
+            <!-- 04 category -->
+            <div
+              class="swiper-slide cursor-pointer relative overflow-hidden group"
+            >
+              <img
+                class="rounded-full mx-auto"
+                src="./assets/category/fruit.png"
+                alt=""
+              />
+              <div
+                class="group-hover:bg-white/30 group-hover:backdrop-blur-sm size-20 mx-auto duration-700 group-hover:scale-80 rounded-full absolute top-0 inset-0 flex items-center justify-center z-10"
+              >
+                <i
+                  class="fa-solid fa-plus opacity-0 group-hover:opacity-100 duration-700 text-3xl text-white"
+                ></i>
+              </div>
+            </div>
+            <!-- 05 category -->
+            <div
+              class="swiper-slide cursor-pointer relative overflow-hidden group"
+            >
+              <img
+                class="rounded-full mx-auto"
+                src="./assets/category/meat.png"
+                alt=""
+              />
+              <div
+                class="group-hover:bg-white/30 group-hover:backdrop-blur-sm size-20 mx-auto duration-700 group-hover:scale-80 rounded-full absolute top-0 inset-0 flex items-center justify-center z-10"
+              >
+                <i
+                  class="fa-solid fa-plus opacity-0 group-hover:opacity-100 duration-700 text-3xl text-white"
+                ></i>
+              </div>
+            </div>
+            <!-- 06 category -->
+            <div
+              class="swiper-slide cursor-pointer relative overflow-hidden group"
+            >
+              <img
+                class="rounded-full mx-auto"
+                src="./assets/category/milk.png"
+                alt=""
+              />
+              <div
+                class="group-hover:bg-white/30 group-hover:backdrop-blur-sm size-20 mx-auto duration-700 group-hover:scale-80 rounded-full absolute top-0 inset-0 flex items-center justify-center z-10"
+              >
+                <i
+                  class="fa-solid fa-plus opacity-0 group-hover:opacity-100 duration-700 text-3xl text-white"
+                ></i>
+              </div>
+            </div>
+            <!-- 07 category -->
+            <div
+              class="swiper-slide cursor-pointer relative overflow-hidden group"
+            >
+              <img
+                class="rounded-full mx-auto"
+                src="./assets/category/snack.png"
+                alt=""
+              />
+              <div
+                class="group-hover:bg-white/30 group-hover:backdrop-blur-sm size-20 mx-auto duration-700 group-hover:scale-80 rounded-full absolute top-0 inset-0 flex items-center justify-center z-10"
+              >
+                <i
+                  class="fa-solid fa-plus opacity-0 group-hover:opacity-100 duration-700 text-3xl text-white"
+                ></i>
+              </div>
+            </div>
+            <!-- 08 category -->
+            <div
+              class="swiper-slide cursor-pointer relative overflow-hidden group"
+            >
+              <img
+                class="rounded-full mx-auto"
+                src="./assets/category/vegetable.png"
+                alt=""
+              />
+              <div
+                class="group-hover:bg-white/30 group-hover:backdrop-blur-sm size-20 mx-auto duration-700 group-hover:scale-80 rounded-full absolute top-0 inset-0 flex items-center justify-center z-10"
+              >
+                <i
+                  class="fa-solid fa-plus opacity-0 group-hover:opacity-100 duration-700 text-3xl text-white"
+                ></i>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- food and vegetables category end -->
+        <!-- PURE FROM OUR FIELDS start -->
+        <section class="mt-15 lg:mt-20">
+          <div class="text-center space-y-3">
+            <img
+              class="bounceInfinite mx-auto"
+              src="./assets/image/orange.png"
+              alt=""
+            />
+            <h1 class="text-4xl font-robbto font-semibold">
+              Pure
+              <span class="text-style font-great">From,</span> Our
+              <span class="font-great text-primary">Fields</span>
+            </h1>
+            <p class="text-stone-500 font-robbto max-w-[50ch] mx-auto">
+              Savor the freshness of nature’s finest fruits. Juicy, sweet, and
+              packed with goodness — handpicked to bring pure flavor and health
+              right to your table.
+            </p>
+          </div>
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mt-10"
+          >
+            <!-- left categories -->
+            <div class="bg-[#edeeec] rounded space-y-3 py-4 px-4 md:px-8">
+              <div class="flex items-center gap-4">
+                <div class="flex gap-1">
+                  <span
+                    class="w-2 h-2 border border-primary rounded-full"
+                  ></span>
+                  <span
+                    class="w-2 h-2 border border-primary rounded-full"
+                  ></span>
+                  <span
+                    class="w-2 h-2 border border-primary rounded-full"
+                  ></span>
+                </div>
+                <p class="font-robbto text-primary">Pure From Our Fields</p>
+              </div>
+              <h4 class="font-robbto text-3xl font-bold max-w-[15ch]">
+                Fresh produce Categories
+              </h4>
+              <!-- category 01 -->
+              <div
+                class="border duration-700 group cursor-pointer border-gray-400 hover:border-primary p-2 rounded-full flex items-center justify-between"
+              >
+                <img
+                  class="size-10 rounded-full"
+                  src="./assets/category/vegetable.png"
+                  alt=""
+                />
+                <p class="text-xl font-robbto">Vegetables</p>
+                <span class="relative size-10">
+                  <span
+                    class="absolute w-full h-full rounded-full border border-gray-400 group-hover:border-primary"
+                  ></span>
+                  <span
+                    class="flex size-10 font-robbto text-stone-500 group-hover:text-primary items-center justify-center"
+                    >15</span
+                  >
+                </span>
+              </div>
+              <!-- category 02 -->
+              <div
+                class="border duration-700 group cursor-pointer border-gray-400 hover:border-primary p-2 rounded-full flex items-center justify-between"
+              >
+                <img
+                  class="size-10 rounded-full"
+                  src="./assets/category/fruit.png"
+                  alt=""
+                />
+                <p class="text-xl font-robbto">Fruits</p>
+                <span class="relative size-10">
+                  <span
+                    class="absolute w-full h-full rounded-full border border-gray-400 group-hover:border-primary"
+                  ></span>
+                  <span
+                    class="flex size-10 font-robbto text-stone-500 group-hover:text-primary items-center justify-center"
+                    >15</span
+                  >
+                </span>
+              </div>
+              <!-- category 03 -->
+              <div
+                class="border duration-700 group cursor-pointer border-gray-400 hover:border-primary p-2 rounded-full flex items-center justify-between"
+              >
+                <img
+                  class="size-10 rounded-full"
+                  src="./assets/category/drink.png"
+                  alt=""
+                />
+                <p class="text-xl font-robbto">Drinks</p>
+                <span class="relative size-10">
+                  <span
+                    class="absolute w-full h-full rounded-full border border-gray-400 group-hover:border-primary"
+                  ></span>
+                  <span
+                    class="flex size-10 font-robbto text-stone-500 group-hover:text-primary items-center justify-center"
+                    >15</span
+                  >
+                </span>
+              </div>
+              <!-- category 04 -->
+              <div
+                class="border duration-700 group cursor-pointer border-gray-400 hover:border-primary p-2 rounded-full flex items-center justify-between"
+              >
+                <img
+                  class="size-10 rounded-full"
+                  src="./assets/category/food.png"
+                  alt=""
+                />
+                <p class="text-xl font-robbto">Foods</p>
+                <span class="relative size-10">
+                  <span
+                    class="absolute w-full h-full rounded-full border border-gray-400 group-hover:border-primary"
+                  ></span>
+                  <span
+                    class="flex size-10 font-robbto text-stone-500 group-hover:text-primary items-center justify-center"
+                    >15</span
+                  >
+                </span>
+              </div>
+              <!-- category 05 -->
+              <div
+                class="border duration-700 group cursor-pointer border-gray-400 hover:border-primary p-2 rounded-full flex items-center justify-between"
+              >
+                <img
+                  class="size-10 rounded-full"
+                  src="./assets/category/snack.png"
+                  alt=""
+                />
+                <p class="text-xl font-robbto">Snacks</p>
+                <span class="relative size-10">
+                  <span
+                    class="absolute w-full h-full rounded-full border border-gray-400 group-hover:border-primary"
+                  ></span>
+                  <span
+                    class="flex size-10 font-robbto text-stone-500 group-hover:text-primary items-center justify-center"
+                    >15</span
+                  >
+                </span>
+              </div>
+              <!-- category 06 -->
+              <div
+                class="border duration-700 group cursor-pointer border-gray-400 hover:border-primary p-2 rounded-full flex items-center justify-between"
+              >
+                <img
+                  class="size-10 rounded-full"
+                  src="./assets/category/meat.png"
+                  alt=""
+                />
+                <p class="text-xl font-robbto">Meat</p>
+                <span class="relative size-10">
+                  <span
+                    class="absolute w-full h-full rounded-full border border-gray-400 group-hover:border-primary"
+                  ></span>
+                  <span
+                    class="flex size-10 font-robbto text-stone-500 group-hover:text-primary items-center justify-center"
+                    >15</span
+                  >
+                </span>
+              </div>
+              <!-- category 06 -->
+              <div
+                class="border duration-700 group cursor-pointer border-gray-400 hover:border-primary p-2 rounded-full flex items-center justify-between"
+              >
+                <img
+                  class="size-10 rounded-full"
+                  src="./assets/category/bakery.png"
+                  alt=""
+                />
+                <p class="text-xl font-robbto">Bakery</p>
+                <span class="relative size-10">
+                  <span
+                    class="absolute w-full h-full rounded-full border border-gray-400 group-hover:border-primary"
+                  ></span>
+                  <span
+                    class="flex size-10 font-robbto text-stone-500 group-hover:text-primary items-center justify-center"
+                    >15</span
+                  >
+                </span>
+              </div>
+              <!-- category 08 -->
+              <div
+                class="border duration-700 group cursor-pointer border-gray-400 hover:border-primary p-2 rounded-full flex items-center justify-between"
+              >
+                <img
+                  class="size-10 rounded-full"
+                  src="./assets/category/milk.png"
+                  alt=""
+                />
+                <p class="text-xl font-robbto">Milk</p>
+                <span class="relative size-10">
+                  <span
+                    class="absolute w-full h-full rounded-full border border-gray-400 group-hover:border-primary"
+                  ></span>
+                  <span
+                    class="flex size-10 font-robbto text-stone-500 group-hover:text-primary items-center justify-center"
+                    >15</span
+                  >
+                </span>
+              </div>
+            </div>
+            <!-- middle site -->
+            <div class="space-y-6">
+              <div class="swiper" id="swiper3">
+                <div class="swiper-wrapper">
+                  <!-- 01 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-1/3"
+                          src="./assets/foodvege/10.jpg"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400"
+                              >$100</span
+                            >
+                            <span>75</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Mango</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Sweet, juicy mangoes bursting with tropical flavor!
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- 02 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-1/3"
+                          src="./assets/foodvege/3 (1).jpg"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400"
+                              >$1200</span
+                            >
+                            <span>600</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Dates</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Sweet, rich dates packed with natural energy.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- 03 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-1/3"
+                          src="./assets/foodvege/8.jpg"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400"
+                              >$300</span
+                            >
+                            <span>180</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Orange</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Zesty, juicy orange bursting with fresh flavor.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- NEW FROM THE FARM 02 -->
+              <div class="swiper" id="swiper3">
+                <div class="swiper-wrapper">
+                  <!-- 01 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-[29%]"
+                          src="./assets/foodvege/9 (2).png"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400"
+                              >$150</span
+                            >
+                            <span>80</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Strawberry</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Sweet, juicy strawberry bursting with fresh delight.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- 02 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-[29%]"
+                          src="./assets/foodvege/10.png"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400">$55</span>
+                            <span>30</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Papapy</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Golden papaya, sweet and creamy tropical bliss.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- 03 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-[29%]"
+                          src="./assets/foodvege/13.png"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400"
+                              >$300</span
+                            >
+                            <span>180</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Grapes</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Fresh, juicy grapes full of sweet, refreshing
+                            flavor.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper" id="swiper3">
+                <div class="swiper-wrapper">
+                  <!-- 01 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-1/3"
+                          src="./assets/foodvege/10.jpg"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400"
+                              >$100</span
+                            >
+                            <span>75</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Mango</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Sweet, juicy mangoes bursting with tropical flavor!
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- 02 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-1/3"
+                          src="./assets/foodvege/3 (1).jpg"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400"
+                              >$1200</span
+                            >
+                            <span>600</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Dates</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Sweet, rich dates packed with natural energy.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- 03 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-1/3"
+                          src="./assets/foodvege/8.jpg"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400"
+                              >$300</span
+                            >
+                            <span>180</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Orange</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Zesty, juicy orange bursting with fresh flavor.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- NEW FROM THE FARM 02 -->
+              <div class="swiper" id="swiper3">
+                <div class="swiper-wrapper">
+                  <!-- 01 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-[29%]"
+                          src="./assets/foodvege/9 (2).png"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400"
+                              >$150</span
+                            >
+                            <span>80</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Strawberry</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Sweet, juicy strawberry bursting with fresh delight.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- 02 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-[29%]"
+                          src="./assets/foodvege/10.png"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400">$55</span>
+                            <span>30</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Papapy</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Golden papaya, sweet and creamy tropical bliss.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- 03 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-[29%]"
+                          src="./assets/foodvege/13.png"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400"
+                              >$300</span
+                            >
+                            <span>180</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Grapes</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Fresh, juicy grapes full of sweet, refreshing
+                            flavor.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- NEW FROM THE FARM 03 -->
+              <div class="swiper" id="swiper3">
+                <div class="swiper-wrapper">
+                  <!-- 01 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-1/3"
+                          src="./assets/foodvege/25_1.jpg"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400"
+                              >$200</span
+                            >
+                            <span>150</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Lychee</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Sweet, juicy lychee with fragrant tropical taste.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- 02 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-[29%]"
+                          src="./assets/foodvege/banana.png"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400">$30</span>
+                            <span>15</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Banana</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Creamy, sweet banana full of natural energy.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- 03 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-[29%]"
+                          src="./assets/foodvege/8.png"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400"
+                              >$300</span
+                            >
+                            <span>180</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Lemon</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Tangy, zesty lemon with a refreshing citrus kick.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- right site -->
+            <div class="space-y-6">
+              <div class="swiper" id="swiper3">
+                <div class="swiper-wrapper">
+                  <!-- 01 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-1/3"
+                          src="./assets/foodvege/10.jpg"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400"
+                              >$100</span
+                            >
+                            <span>75</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Mango</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Sweet, juicy mangoes bursting with tropical flavor!
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- 02 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-1/3"
+                          src="./assets/foodvege/3 (1).jpg"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400"
+                              >$1200</span
+                            >
+                            <span>600</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Dates</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Sweet, rich dates packed with natural energy.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- 03 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-1/3"
+                          src="./assets/foodvege/8.jpg"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400"
+                              >$300</span
+                            >
+                            <span>180</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Orange</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Zesty, juicy orange bursting with fresh flavor.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- NEW FROM THE FARM 02 -->
+              <div class="swiper" id="swiper3">
+                <div class="swiper-wrapper">
+                  <!-- 01 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-[29%]"
+                          src="./assets/foodvege/9 (2).png"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400"
+                              >$150</span
+                            >
+                            <span>80</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Strawberry</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Sweet, juicy strawberry bursting with fresh delight.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- 02 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-[29%]"
+                          src="./assets/foodvege/10.png"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400">$55</span>
+                            <span>30</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Papapy</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Golden papaya, sweet and creamy tropical bliss.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- 03 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-[29%]"
+                          src="./assets/foodvege/13.png"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400"
+                              >$300</span
+                            >
+                            <span>180</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Grapes</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Fresh, juicy grapes full of sweet, refreshing
+                            flavor.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper" id="swiper3">
+                <div class="swiper-wrapper">
+                  <!-- 01 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-1/3"
+                          src="./assets/foodvege/10.jpg"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400"
+                              >$100</span
+                            >
+                            <span>75</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Mango</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Sweet, juicy mangoes bursting with tropical flavor!
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- 02 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-1/3"
+                          src="./assets/foodvege/3 (1).jpg"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400"
+                              >$1200</span
+                            >
+                            <span>600</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Dates</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Sweet, rich dates packed with natural energy.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- 03 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-1/3"
+                          src="./assets/foodvege/8.jpg"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400"
+                              >$300</span
+                            >
+                            <span>180</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Orange</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Zesty, juicy orange bursting with fresh flavor.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- NEW FROM THE FARM 02 -->
+              <div class="swiper" id="swiper3">
+                <div class="swiper-wrapper">
+                  <!-- 01 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-[29%]"
+                          src="./assets/foodvege/9 (2).png"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400"
+                              >$150</span
+                            >
+                            <span>80</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Strawberry</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Sweet, juicy strawberry bursting with fresh delight.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- 02 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-[29%]"
+                          src="./assets/foodvege/10.png"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400">$55</span>
+                            <span>30</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Papapy</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Golden papaya, sweet and creamy tropical bliss.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- 03 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-[29%]"
+                          src="./assets/foodvege/13.png"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400"
+                              >$300</span
+                            >
+                            <span>180</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Grapes</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Fresh, juicy grapes full of sweet, refreshing
+                            flavor.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- NEW FROM THE FARM 03 -->
+              <div class="swiper" id="swiper3">
+                <div class="swiper-wrapper">
+                  <!-- 01 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-1/3"
+                          src="./assets/foodvege/25_1.jpg"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400"
+                              >$200</span
+                            >
+                            <span>150</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Lychee</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Sweet, juicy lychee with fragrant tropical taste.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- 02 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-[29%]"
+                          src="./assets/foodvege/banana.png"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400">$30</span>
+                            <span>15</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Banana</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Creamy, sweet banana full of natural energy.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- 03 -->
+                  <div class="swiper-slide cursor-grab">
+                    <div class="border border-gray-300 rounded-lg p-2">
+                      <div class="flex gap-4 items-center">
+                        <img
+                          class="max-w-[29%]"
+                          src="./assets/foodvege/8.png"
+                          alt=""
+                        />
+                        <div>
+                          <p class="font-robbto">
+                            Price:
+                            <span class="line-through text-stone-400"
+                              >$300</span
+                            >
+                            <span>180</span>
+                          </p>
+                          <h4 class="font-robbto">
+                            Name:
+                            <span class="text-xl font-robbto">Lemon</span>
+                          </h4>
+                          <p class="text-stone-500 font-robbto">
+                            Tangy, zesty lemon with a refreshing citrus kick.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- PURE FROM OUR FIELDS end -->
+
+        <!-- Wholesome Food, Crafted by Nature strat -->
+        <section class="mt-15 lg:mt-20">
+          <div class="text-center space-y-3">
+            <img
+              class="bounceInfinite mx-auto"
+              src="./assets/image/orange.png"
+              alt=""
+            />
+            <h1 class="text-4xl font-robbto font-semibold">
+              Wholesome Crafted
+              <span class="text-style font-great">Food,</span> Crafted by
+              <span class="font-great text-primary">Nature</span>
+            </h1>
+            <p class="text-stone-500 font-robbto max-w-[50ch] mx-auto">
+              Savor the freshness of nature’s finest fruits. Juicy, sweet, and
+              packed with goodness — handpicked to bring pure flavor and health
+              right to your table.
+            </p>
+          </div>
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mt-10"
+          >
+            <!-- NEW FROM THE FARM start -->
+            <div>
+              <div>
+                <small class="font-robbto text-xs tracking-[5px] text-gray-500"
+                  >NEW FROM THE FARM</small
+                >
+                <div class="flex justify-between">
+                  <h3 class="text-2xl font-robbto font-semibold">
+                    <span class="text-style">organic</span> new arrivals
+                  </h3>
+                  <span class="flex items-center">
+                    <i
+                      id="btn-prev"
+                      class="fa-solid fa-arrow-left-long border duration-700 border-gray-400 text-gray-400 hover:bg-primary hover:text-style rounded-l py-1 px-3 cursor-pointer text-sm"
+                    ></i>
+                    <i
+                      id="btn-next"
+                      class="fa-solid fa-arrow-right-long border duration-700 border-gray-400 text-gray-400 border-l-0 hover:bg-primary hover:text-style rounded-r py-1 px-3 cursor-pointer text-sm"
+                    ></i>
+                  </span>
+                </div>
+              </div>
+              <div class="mt-6 space-y-3">
+                <!-- NEW FROM THE FARM 01 -->
+                <div class="swiper" id="swiper3">
+                  <div class="swiper-wrapper">
+                    <!-- 01 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-1/3"
+                            src="./assets/foodvege/10.jpg"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$100</span
+                              >
+                              <span>75</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto">Mango</span>
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Sweet, juicy mangoes bursting with tropical
+                              flavor!
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- 02 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-1/3"
+                            src="./assets/foodvege/3 (1).jpg"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$1200</span
+                              >
+                              <span>600</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto">Dates</span>
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Sweet, rich dates packed with natural energy.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- 03 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-1/3"
+                            src="./assets/foodvege/8.jpg"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$300</span
+                              >
+                              <span>180</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto">Orange</span>
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Zesty, juicy orange bursting with fresh flavor.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- NEW FROM THE FARM 02 -->
+                <div class="swiper" id="swiper3">
+                  <div class="swiper-wrapper">
+                    <!-- 01 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-[29%]"
+                            src="./assets/foodvege/9 (2).png"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$150</span
+                              >
+                              <span>80</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto"
+                                >Strawberry</span
+                              >
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Sweet, juicy strawberry bursting with fresh
+                              delight.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- 02 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-[29%]"
+                            src="./assets/foodvege/10.png"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$55</span
+                              >
+                              <span>30</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto">Papapy</span>
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Golden papaya, sweet and creamy tropical bliss.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- 03 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-[29%]"
+                            src="./assets/foodvege/13.png"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$300</span
+                              >
+                              <span>180</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto">Grapes</span>
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Fresh, juicy grapes full of sweet, refreshing
+                              flavor.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- NEW FROM THE FARM 03 -->
+                <div class="swiper" id="swiper3">
+                  <div class="swiper-wrapper">
+                    <!-- 01 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-1/3"
+                            src="./assets/foodvege/25_1.jpg"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$200</span
+                              >
+                              <span>150</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto">Lychee</span>
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Sweet, juicy lychee with fragrant tropical taste.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- 02 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-[29%]"
+                            src="./assets/foodvege/banana.png"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$30</span
+                              >
+                              <span>15</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto">Banana</span>
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Creamy, sweet banana full of natural energy.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- 03 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-[29%]"
+                            src="./assets/foodvege/8.png"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$300</span
+                              >
+                              <span>180</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto">Lemon</span>
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Tangy, zesty lemon with a refreshing citrus kick.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- NEW FROM THE FARM end -->
+
+            <!-- Best Seller start -->
+            <div>
+              <div>
+                <small class="font-robbto text-xs tracking-[5px] text-gray-500"
+                  >Best Seller</small
+                >
+                <div class="flex justify-between">
+                  <h3 class="text-2xl font-robbto font-semibold">
+                    <span class="text-style">organic</span> popular
+                  </h3>
+                  <span class="flex items-center">
+                    <i
+                      class="fa-solid fa-arrow-left-long border duration-700 border-gray-400 text-gray-400 hover:bg-primary hover:text-style rounded-l py-1 px-3 cursor-pointer text-sm"
+                    ></i>
+                    <i
+                      class="fa-solid fa-arrow-right-long border duration-700 border-gray-400 text-gray-400 border-l-0 hover:bg-primary hover:text-style rounded-r py-1 px-3 cursor-pointer text-sm"
+                    ></i>
+                  </span>
+                </div>
+              </div>
+              <div class="mt-6 space-y-3">
+                <!-- Best Seller 01 -->
+                <div class="swiper" id="swiper3">
+                  <div class="swiper-wrapper">
+                    <!-- 01 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-1/3"
+                            src="./assets/foodvege/10.jpg"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$100</span
+                              >
+                              <span>75</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto">Mango</span>
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Sweet, juicy mangoes bursting with tropical
+                              flavor!
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- 02 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-1/3"
+                            src="./assets/foodvege/3 (1).jpg"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$1200</span
+                              >
+                              <span>600</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto">Dates</span>
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Sweet, rich dates packed with natural energy.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- 03 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-1/3"
+                            src="./assets/foodvege/8.jpg"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$300</span
+                              >
+                              <span>180</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto">Orange</span>
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Zesty, juicy orange bursting with fresh flavor.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- Best Seller 02 -->
+                <div class="swiper" id="swiper3">
+                  <div class="swiper-wrapper">
+                    <!-- 01 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-[29%]"
+                            src="./assets/foodvege/9 (2).png"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$150</span
+                              >
+                              <span>80</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto"
+                                >Strawberry</span
+                              >
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Sweet, juicy strawberry bursting with fresh
+                              delight.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- 02 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-[29%]"
+                            src="./assets/foodvege/10.png"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$55</span
+                              >
+                              <span>30</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto">Papapy</span>
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Golden papaya, sweet and creamy tropical bliss.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- 03 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-[29%]"
+                            src="./assets/foodvege/13.png"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$300</span
+                              >
+                              <span>180</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto">Grapes</span>
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Fresh, juicy grapes full of sweet, refreshing
+                              flavor.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- Best Seller 03 -->
+                <div class="swiper" id="swiper3">
+                  <div class="swiper-wrapper">
+                    <!-- 01 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-1/3"
+                            src="./assets/foodvege/25_1.jpg"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$200</span
+                              >
+                              <span>150</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto">Lychee</span>
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Sweet, juicy lychee with fragrant tropical taste.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- 02 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-[29%]"
+                            src="./assets/foodvege/banana.png"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$30</span
+                              >
+                              <span>15</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto">Banana</span>
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Creamy, sweet banana full of natural energy.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- 03 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-[29%]"
+                            src="./assets/foodvege/8.png"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$300</span
+                              >
+                              <span>180</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto">Lemon</span>
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Tangy, zesty lemon with a refreshing citrus kick.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Best Seller end -->
+
+            <!-- organic random -->
+            <div>
+              <div>
+                <small class="font-robbto text-xs tracking-[5px] text-gray-500"
+                  >Customer Needs</small
+                >
+                <div class="flex justify-between">
+                  <h3 class="text-2xl font-robbto font-semibold">
+                    <span class="text-style">organic</span> random
+                  </h3>
+                  <span class="flex items-center">
+                    <i
+                      class="fa-solid fa-arrow-left-long border duration-700 border-gray-400 text-gray-400 hover:bg-primary hover:text-style rounded-l py-1 px-3 cursor-pointer text-sm"
+                    ></i>
+                    <i
+                      class="fa-solid fa-arrow-right-long border duration-700 border-gray-400 text-gray-400 border-l-0 hover:bg-primary hover:text-style rounded-r py-1 px-3 cursor-pointer text-sm"
+                    ></i>
+                  </span>
+                </div>
+              </div>
+              <div class="mt-6 space-y-3">
+                <!-- Best Seller 01 -->
+                <div class="swiper" id="swiper3">
+                  <div class="swiper-wrapper">
+                    <!-- 01 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-1/3"
+                            src="./assets/foodvege/10.jpg"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$100</span
+                              >
+                              <span>75</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto">Mango</span>
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Sweet, juicy mangoes bursting with tropical
+                              flavor!
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- 02 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-1/3"
+                            src="./assets/foodvege/3 (1).jpg"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$1200</span
+                              >
+                              <span>600</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto">Dates</span>
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Sweet, rich dates packed with natural energy.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- 03 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-1/3"
+                            src="./assets/foodvege/8.jpg"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$300</span
+                              >
+                              <span>180</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto">Orange</span>
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Zesty, juicy orange bursting with fresh flavor.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- Best Seller 02 -->
+                <div class="swiper" id="swiper3">
+                  <div class="swiper-wrapper">
+                    <!-- 01 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-[29%]"
+                            src="./assets/foodvege/9 (2).png"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$150</span
+                              >
+                              <span>80</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto"
+                                >Strawberry</span
+                              >
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Sweet, juicy strawberry bursting with fresh
+                              delight.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- 02 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-[29%]"
+                            src="./assets/foodvege/10.png"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$55</span
+                              >
+                              <span>30</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto">Papapy</span>
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Golden papaya, sweet and creamy tropical bliss.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- 03 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-[29%]"
+                            src="./assets/foodvege/13.png"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$300</span
+                              >
+                              <span>180</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto">Grapes</span>
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Fresh, juicy grapes full of sweet, refreshing
+                              flavor.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- Best Seller 03 -->
+                <div class="swiper" id="swiper3">
+                  <div class="swiper-wrapper">
+                    <!-- 01 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-1/3"
+                            src="./assets/foodvege/25_1.jpg"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$200</span
+                              >
+                              <span>150</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto">Lychee</span>
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Sweet, juicy lychee with fragrant tropical taste.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- 02 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-[29%]"
+                            src="./assets/foodvege/banana.png"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$30</span
+                              >
+                              <span>15</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto">Banana</span>
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Creamy, sweet banana full of natural energy.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- 03 -->
+                    <div class="swiper-slide cursor-grab">
+                      <div class="border border-gray-300 rounded-lg p-2">
+                        <div class="flex gap-4 items-center">
+                          <img
+                            class="max-w-[29%]"
+                            src="./assets/foodvege/8.png"
+                            alt=""
+                          />
+                          <div>
+                            <p class="font-robbto">
+                              Price:
+                              <span class="line-through text-stone-400"
+                                >$300</span
+                              >
+                              <span>180</span>
+                            </p>
+                            <h4 class="font-robbto">
+                              Name:
+                              <span class="text-xl font-robbto">Lemon</span>
+                            </h4>
+                            <p class="text-stone-500 font-robbto">
+                              Tangy, zesty lemon with a refreshing citrus kick.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Best Seller end -->
+          </div>
+        </section>
+        <!-- Wholesome Food, Crafted by Nature end -->
+
+        <!-- we are organic farmfood start -->
+        <section class="mt-15 lg:mt-20">
+          <div class="text-center space-y-3">
+            <img
+              class="bounceInfinite mx-auto"
+              src="./assets/image/orange.png"
+              alt=""
+            />
+            <h1 class="text-4xl font-robbto font-semibold max-w-[35ch] mx-auto">
+              Purely grown,
+              <span class="text-style font-great">naturally</span> fresh — our
+              trusted
+              <span class="font-great text-primary">organic</span> harvest.
+            </h1>
+            <p class="text-stone-500 font-robbto max-w-[50ch] mx-auto">
+              Explore daily essentials like rice, pulses, and eggs along with
+              farm-fresh vegetables including carrots, spinach, potatoes, and
+              green chili—perfect for healthy meals.
+            </p>
+          </div>
+          <div class="grid lg:grid-cols-3 gap-4 mt-10">
+            <!-- left site content -->
+            <div class="space-y-3">
+              <!-- 01 content -->
+              <div class="space-y-4">
+                <div class="flex gap-2 justify-end">
+                  <h4
+                    class="text-xl font-robbto text-[#515151] animate__animated animate__fadeInDown animate__delay-1s"
+                  >
+                    Premium Quality
+                  </h4>
+                  <span class="relative size-8 mt-6">
+                    <span
+                      class="absolute w-full h-full animate-ping rounded-full bg-primary opacity-75"
+                    ></span>
+                    <img
+                      class="rounded-full animate__animated animate__fadeInDown"
+                      src="./assets/category/vegetable.png"
+                      alt=""
+                    />
+                  </span>
+                </div>
+                <p
+                  class="text-end font-robbto text-stone-500 animate__animated animate__fadeInUp animate__delay-2s"
+                >
+                  Top-notch freshness and flavor — premium quality you can
+                  taste.
+                </p>
+              </div>
+              <!-- 02 content -->
+              <div class="space-y-4">
+                <div class="flex gap-2 justify-end">
+                  <h4
+                    class="text-xl font-robbto text-[#515151] animate__animated animate__fadeInDown animate__delay-1s"
+                  >
+                    Always Fresh
+                  </h4>
+                  <span class="relative size-8 mt-6">
+                    <span
+                      class="absolute w-full h-full animate-ping rounded-full bg-primary opacity-75"
+                    ></span>
+                    <img
+                      class="rounded-full animate__animated animate__fadeInDown"
+                      src="./assets/category/food.png"
+                      alt=""
+                    />
+                  </span>
+                </div>
+                <p
+                  class="text-end font-robbto text-stone-500 animate__animated animate__fadeInUp animate__delay-2s"
+                >
+                  Exceptional freshness and taste — delivering quality in every
+                  bite
+                </p>
+              </div>
+              <!-- 03 content -->
+              <div class="space-y-4">
+                <div class="flex gap-2 justify-end">
+                  <h4
+                    class="text-xl font-robbto text-[#515151] animate__animated animate__fadeInDown animate__delay-1s"
+                  >
+                    Purely Organic
+                  </h4>
+                  <span class="relative size-8 mt-6">
+                    <span
+                      class="absolute w-full h-full animate-ping rounded-full bg-primary opacity-75"
+                    ></span>
+                    <img
+                      class="rounded-full animate__animated animate__fadeInDown"
+                      src="./assets/category/snack.png"
+                      alt=""
+                    />
+                  </span>
+                </div>
+                <p
+                  class="text-end font-robbto text-stone-500 animate__animated animate__fadeInUp animate__delay-2s"
+                >
+                  Outstanding flavor and quality — bringing freshness to each
+                  bite
+                </p>
+              </div>
+            </div>
+            <!-- center image -->
+            <div>
+              <img class="mx-auto" src="./assets/image/v1.png" alt="" />
+            </div>
+            <!-- right site content -->
+            <div class="space-y-3">
+              <!-- 01 content -->
+              <div class="space-y-4">
+                <div class="flex gap-2">
+                  <span class="relative size-8 mt-6">
+                    <span
+                      class="absolute w-full h-full animate-ping rounded-full bg-primary opacity-75"
+                    ></span>
+                    <img
+                      class="rounded-full animate__animated animate__fadeInDown"
+                      src="./assets/category/fruit.png"
+                      alt=""
+                    />
+                  </span>
+                  <h4
+                    class="text-xl font-robbto text-[#515151] animate__animated animate__fadeInDown animate__delay-1s"
+                  >
+                    100% Organic Guarantee
+                  </h4>
+                </div>
+                <p
+                  class="font-robbto text-stone-500 animate__animated animate__fadeInUp animate__delay-2s"
+                >
+                  Certified organic and pure — ensuring quality in every harvest
+                </p>
+              </div>
+              <!-- 02 content -->
+              <div class="space-y-4">
+                <div class="flex gap-2">
+                  <span class="relative size-8 mt-6">
+                    <span
+                      class="absolute w-full h-full animate-ping rounded-full bg-primary opacity-75"
+                    ></span>
+                    <img
+                      class="rounded-full animate__animated animate__fadeInDown"
+                      src="./assets/category/drink.png"
+                      alt=""
+                    />
+                  </span>
+                  <h4
+                    class="text-xl font-robbto text-[#515151] animate__animated animate__fadeInDown animate__delay-1s"
+                  >
+                    Super healthy
+                  </h4>
+                </div>
+                <p
+                  class="font-robbto text-stone-500 animate__animated animate__fadeInUp animate__delay-2s"
+                >
+                  Super healthy and fresh, boosting your energy and wellness
+                  daily.
+                </p>
+              </div>
+              <!-- 03 content -->
+              <div class="space-y-4">
+                <div class="flex gap-2">
+                  <span class="relative size-8 mt-6">
+                    <span
+                      class="absolute w-full h-full animate-ping rounded-full bg-primary opacity-75"
+                    ></span>
+                    <img
+                      class="rounded-full animate__animated animate__fadeInDown"
+                      src="./assets/category/bakery.png"
+                      alt=""
+                    />
+                  </span>
+                  <h4
+                    class="text-xl font-robbto text-[#515151] animate__animated animate__fadeInDown animate__delay-1s"
+                  >
+                    Best Quality
+                  </h4>
+                </div>
+                <p
+                  class="font-robbto text-stone-500 animate__animated animate__fadeInUp animate__delay-2s"
+                >
+                  Nutritious, fresh, and pure, enhancing your strength and daily
+                  health.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- we are organic farmfood end -->
+      </section>
+    </main>
+    <footer
+      class="hero mt-20"
+      style="background-image: url(./assets/log/footer.jpg)"
+    >
+      <div class="hero-overlay bg-black/90"></div>
+      <div class="w-[90%] md:w-[95%] lg:w-[85%] mx-auto pt-10 space-y-15">
+        <div
+          class="flex flex-col md:flex-row justify-between items-center gap-5"
+        >
+          <div class="flex-1 flex items-center gap-2">
+            <img
+              class="rounded-full cursor-pointer max-w-16"
+              src="./assets/log/logo.png"
+              alt=""
+            />
+            <a
+              href="#"
+              title="GRAINLEAF"
+              class="text-2xl text-style truncate font-robbto font-semibold"
+              >GrainLeaf</a
+            >
+          </div>
+          <div class="flex items-center flex-2">
+            <input
+              class="px-4 py-2 font-robbto focus:border-sky-primary focus:outline focus:outline-primary text-gray-400 rounded-l-full w-full"
+              type="search"
+              name=""
+              id=""
+              placeholder="Your Phone Number"
+            />
+            <button
+              class="px-4 py-2 font-robbto border-l-0 border border-gray-400 rounded-r-full hover:bg-primary duration-700 hover:border-primary text-white"
+            >
+              Subscribe
+            </button>
+          </div>
+          <div class="flex gap-4 justify-end flex-1">
+            <span
+              class="size-10 cursor-pointer hover:bg-primary duration-700 flex items-center justify-center rounded-full border-2 border-style text-white"
+            >
+              <i class="fa-brands fa-facebook-f"></i
+            ></span>
+            <span
+              id="user-inof"
+              class="size-10 cursor-pointer hover:bg-primary duration-700 flex items-center justify-center rounded-full border-2 border-style text-white"
+            >
+              <i class="fa-brands fa-twitter"></i
+            ></span>
+            <span
+              class="size-10 cursor-pointer hover:bg-primary duration-700 flex items-center justify-center rounded-full border-2 border-style text-white"
+              ><i class="fa-brands fa-youtube"></i>
+            </span>
+            <span
+              class="size-10 cursor-pointer hover:bg-primary duration-700 flex items-center justify-center rounded-full border-2 border-style text-white"
+              ><i class="fa-brands fa-google-plus-g"></i>
+            </span>
+          </div>
+        </div>
+        <div class="grid md:grid-cols-3 lg:grid-cols-4 space-y-6 lg:space-y-0">
+          <nav class="space-y-3">
+            <h6 class="text-xl font-semibold font-robbto text-white">
+              Why People Like us
+            </h6>
+            <p class="font-robbto text-sm max-w-[40ch] leading-6 text-gray-400">
+              Fresh, flavorful, and handpicked with care! Our fruits and
+              vegetables bring natural health, vibrant taste, and joy to your
+              meals. Straight from farm to table, delivering quality and
+              freshness in every bite for a wholesome and delicious experience.
+            </p>
+          </nav>
+          <nav class="space-y-3 md:mx-auto">
+            <h6 class="text-xl font-semibold font-robbto text-white">
+              Information
+            </h6>
+            <div class="flex flex-col space-y-2">
+              <a
+                class="link link-hover font-robbto text-gray-400 duration-700 hover:text-primary"
+                >About Us</a
+              >
+              <a
+                class="link link-hover font-robbto text-gray-400 duration-700 hover:text-primary"
+                >Delivery Information</a
+              >
+              <a
+                class="link link-hover font-robbto text-gray-400 duration-700 hover:text-primary"
+                >Privacy policy</a
+              >
+              <a
+                class="link link-hover font-robbto text-gray-400 duration-700 hover:text-primary"
+                >Terms & Conditions</a
+              >
+              <a
+                class="link link-hover font-robbto text-gray-400 duration-700 hover:text-primary"
+                >Retrun policy</a
+              >
+            </div>
+          </nav>
+          <nav class="space-y-3 md:mx-auto">
+            <h6
+              class="text-xl font-s font-robbtoemibold font-robbto text-white"
+            >
+              My Account
+            </h6>
+            <div class="flex flex-col space-y-2">
+              <a
+                class="link link-hover font-robbto text-gray-400 duration-700 hover:text-primary"
+                >My Account</a
+              >
+              <a
+                class="link link-hover font-robbto text-gray-400 duration-700 hover:text-primary"
+                >Shopping Cart</a
+              >
+              <a
+                class="link link-hover font-robbto text-gray-400 duration-700 hover:text-primary"
+                >Wislist</a
+              >
+              <a
+                class="link link-hover font-robbto text-gray-400 duration-700 hover:text-primary"
+                >Order History</a
+              >
+              <a
+                class="link link-hover font-robbto text-gray-400 duration-700 hover:text-primary"
+                >Inernational Orders</a
+              >
+            </div>
+          </nav>
+          <nav class="space-y-3 lg:mx-auto">
+            <h6 class="text-xl font-semibold font-robbto text-white">
+              Contact Us
+            </h6>
+            <div class="flex flex-col space-y-2">
+              <p class="text-white font-robbto">
+                Address:
+                <span class="text-gray-400">1275 Dhaka Bangladesh</span>
+              </p>
+              <p class="text-white font-robbto">
+                Email: <span class="text-gray-400">grainLeaf@email.com</span>
+              </p>
+              <p class="text-white font-robbto">
+                Phone: <span class="text-gray-400">+01817953110</span>
+              </p>
+              <p class="text-white font-robbto">Payment Accepted</p>
+              <img
+                class="cursor-pointer mt-2 max-w-8/12"
+                src="./assets/log/payment.png"
+                alt=""
+              />
+            </div>
+          </nav>
+        </div>
+        <!-- footer bottom section -->
+        <section
+          class="flex flex-col md:flex-row justify-between space-y-3 md:space-y-0 md:items-center"
+        >
+          <aside class="font-robbto text-gray-300">
+            <p>
+              Copyright © 2022 <span class="text-primary">GrainLeaf</span> Inc.
+              All rights reserved.
+            </p>
+          </aside>
+          <nav class="flex flex-col md:flex-row gap-6">
+            <p
+              class="duration-700 text-gray-300 hover:text-primary cursor-pointer"
+            >
+              Privacy
+            </p>
+            <p
+              class="duration-700 text-gray-300 hover:text-primary cursor-pointer"
+            >
+              Terms of Use
+            </p>
+            <p
+              class="duration-700 text-gray-300 hover:text-primary cursor-pointer"
+            >
+              Sales and Refuonds
+            </p>
+          </nav>
+        </section>
+      </div>
+    </footer>
+    <!-- swiper main css -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- javascript added -->
+    <script src="script/script.js"></script>
+  </body>
+</html>
